@@ -1,7 +1,6 @@
 # Platform detection
 set OS (uname)
 
-
 # macOS Settings
 if test "$OS" = "Darwin"
     # Homebrew (Apple Silicon)
@@ -30,3 +29,7 @@ set -gx PATH $PATH $HOME/.local/bin
 # Disable Greeting
 set fish_greeting ""
 
+
+# Set NVIM as Editor
+set -gx EDITOR nvim
+set -gx VISUAL nvim
